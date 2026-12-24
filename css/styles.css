@@ -1871,8 +1871,6 @@ legend {
   margin-bottom: auto;
 }
 .footer-links {
-  justify-content: space-between;
-  gap: var(--space-12);
   background-color: var(--surface);
 }
 .footer-nav {
@@ -1897,19 +1895,6 @@ legend {
   color: var(--accent);
 }
 
-.footer-offices {
-  display: grid;
-  grid-template-columns: 4fr 3fr;
-  padding-top: var(--space-5);
-  border-top: 1px solid var(--line);
-}
-
-.footer-offices p {
-  color: var(--muted);
-}
-.footer-offices li {
-  color: var(--heading);
-}
 .copyright {
   margin-top: var(--space-6);
   font-size: var(--text-small);
@@ -2313,7 +2298,7 @@ legend {
   }
   .footer-brand,
   .footer-links {
-    min-height: 26rem;
+    min-height: 20rem;
     padding: var(--space-8);
   }
   .footer-brand img {
@@ -2321,10 +2306,6 @@ legend {
   }
   .footer-nav a {
     font-size: var(--text-h4);
-  }
-  .footer-offices ul {
-    display: flex;
-    gap: var(--space-6);
   }
 }
 
