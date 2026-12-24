@@ -1065,9 +1065,48 @@ main {
 }
 
 .expertise-map {
+  display: block;
   width: 124%;
+  height: auto;
   max-width: none;
   margin: var(--space-10) 0 0 -12%;
+}
+
+.pin {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.halo {
+  opacity: 0.28;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulse 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.pin:nth-child(3n) .halo {
+  animation-delay: -0.7s;
+}
+
+.pin:nth-child(4n + 1) .halo {
+  animation-delay: -1.3s;
+}
+
+.pin:nth-child(5n + 2) .halo {
+  animation-delay: -1.9s;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.08;
+    transform: scale(1.25);
+  }
+}
+
+@media (max-width: 480px) {
+  .pin {
+    transform: scale(1.7);
+  }
 }
 
 .expertise-card {
